@@ -58,6 +58,6 @@ Each bit of extra data you add to the _extraData_ section is split into 3 parts:
 
 **Value** is the value you're comparing the data watcher object to. If you set the type to 4 or above, you'll have to put your value in quotes, and if 5 or above you'll need to write it in a special format.
 
-For ItemStack data types, the format is the same as the **itemName** field from **itemData**. There one difference: the metadata is part of the item name. To specify metadata, you MUST include "minecraft:" or "modid:" and add the metadata at the end of name using ":" as a separator. For example, for a zombie skull you'd use "minecraft:skull:2".
+For _ItemStack_ data types, the format is the same as the **itemName** field from **itemData**. There one difference: the metadata is part of the item name. To specify metadata, you MUST include "minecraft:" or "modid:" and add the metadata at the end of name using ":" as a separator. For example, for a zombie skull you'd use "minecraft:skull:2".
 
-For both BlockPos and Rotations data types, simply put the coordinates in quotes separated by ";". For example, for the coordinates (89, -200, 420), you'd use "89;-200;420", simple as that.
+For both _BlockPos_ and _Rotations_ data types, simply put the coordinates in quotes separated by ";". For example, for the coordinates (89, -200, 420), you'd use "89;-200;420", simple as that.
